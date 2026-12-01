@@ -5,8 +5,17 @@ This is a comprehensive index of the synchronized LINE Developers documentation,
 ## Docs > Basics > Channel Access Token
 - [Channel access token](docs/basics/channel-access-token/index.html.md)
 
+## Docs > Basics > Credential Leak Overview
+- [Channel credentials and the impact of leaks](docs/basics/credential-leak-overview/index.html.md)
+
+## Docs > Basics > Invalidate Channel Access Tokens
+- [Respond to suspected third-party issuance of channel access tokens](docs/basics/invalidate-channel-access-tokens/index.html.md)
+
 ## Docs > Basics > Line Api Status
 - [Check the availability of the LINE Platform (LINE API Status)](docs/basics/line-api-status/index.html.md)
+
+## Docs > Basics > Responding To Credential Leaks
+- [Respond to suspected channel credential leaks](docs/basics/responding-to-credential-leaks/index.html.md)
 
 ## Docs > Basics > User Profile
 - [Get user profile information](docs/basics/user-profile/index.html.md)
