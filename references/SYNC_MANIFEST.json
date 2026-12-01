@@ -1,9 +1,9 @@
 {
-  "document_count": 210,
+  "document_count": 213,
   "language": "en",
   "schema_version": 1,
   "source_subfolder": "docs/en",
   "source_url": "https://github.com/line/line-developers-docs-source.git",
-  "synced_at": "2026-11-27T13:23:28Z",
-  "upstream_commit": "c846dcc07fdc2f2a0119957fd0d9e7d4c778fbca"
+  "synced_at": "2026-12-01T22:07:13Z",
+  "upstream_commit": "cebb61b9565a3877a35e3eed59e96dcf17bc4a31"
 }
