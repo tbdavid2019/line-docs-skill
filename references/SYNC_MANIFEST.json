@@ -4,6 +4,6 @@
   "schema_version": 1,
   "source_subfolder": "docs/en",
   "source_url": "https://github.com/line/line-developers-docs-source.git",
-  "synced_at": "2026-12-04T04:55:40Z",
-  "upstream_commit": "9feba12837febff6013fc6d8d270fc968ea88c9e"
+  "synced_at": "2026-12-07T14:32:21Z",
+  "upstream_commit": "c22aec1cbb5cb1ff282d5234d1663a35f05a4c3a"
 }
