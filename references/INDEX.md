@@ -254,6 +254,9 @@ This is a comprehensive index of the synchronized LINE Developers documentation,
 ## Docs > Line Mini App > Develop > Custom Path
 - [Configuring Custom Path](docs/line-mini-app/develop/custom-path/index.html.md)
 
+## Docs > Line Mini App > Develop > Design Re Entry Screen
+- [Design screens for user re-entry](docs/line-mini-app/develop/design-re-entry-screen/index.html.md)
+
 ## Docs > Line Mini App > Develop > Develop Overview
 - [Getting started](docs/line-mini-app/develop/develop-overview/index.html.md)
 
