@@ -354,7 +354,7 @@ This is a comprehensive index of the synchronized LINE Developers documentation,
 - [Running your service](docs/line-mini-app/service/service-operation/index.html.md)
 
 ## Docs > Line Mini App > Service > Update Service
-- [Re-review after updating your verified MINI App](docs/line-mini-app/service/update-service/index.html.md)
+- [List of items requiring re-review when updating your verified MINI App](docs/line-mini-app/service/update-service/index.html.md)
 
 ## Docs > Line Mini App > Submit > Submission Guide
 - [Submitting LINE MINI App](docs/line-mini-app/submit/submission-guide/index.html.md)
